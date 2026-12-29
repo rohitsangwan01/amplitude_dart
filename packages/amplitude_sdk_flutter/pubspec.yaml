@@ -1,0 +1,23 @@
+name: amplitude_sdk_flutter
+description: Unofficial Amplitude analytics for Flutter, written in Dart. Sessions, app lifecycle and screen view tracking, persistent storage and device context. Ported from Amplitude-Kotlin.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  amplitude_dart: ^0.1.0
+  device_info_plus: ^13.3.0
+  flutter:
+    sdk: flutter
+  package_info_plus: ^10.2.2
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

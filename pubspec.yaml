@@ -1,0 +1,10 @@
+name: amplitude_dart_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+workspace:
+  - packages/amplitude_dart
+  - packages/amplitude_sdk_flutter
+  - packages/amplitude_sdk_flutter/example
