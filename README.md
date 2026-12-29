@@ -1,4 +1,4 @@
-# amplitude_dart
+# Amplitude Dart
 
 > **Unofficial.** This is a community port. It is not made, endorsed or supported by Amplitude, Inc. For the official Flutter SDK, see [`amplitude_flutter`](https://pub.dev/packages/amplitude_flutter). "Amplitude" is a trademark of Amplitude, Inc.
 
